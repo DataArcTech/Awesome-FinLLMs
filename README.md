@@ -34,7 +34,9 @@ coming soon
 
 
 ## Datasets
-coming soon
+|  Date  | Name |      Author       |    Institute    | Links  | Description |
+| :-----: | :-----: | :------------------: | :--------------: | :--------------: | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 2026-12 | Chief Index SEC CEO Benchmarks | Amos Weiskopf | Chief Index | [![github](https://img.shields.io/github/stars/amosWeiskopf/chiefindex-ceo-benchmarks.svg?style=social)](https://github.com/amosWeiskopf/chiefindex-ceo-benchmarks)[![huggingface](https://img.shields.io/badge/%F0%9F%A4%97-Dataset-yellow.svg)](https://huggingface.co/datasets/amoswskpf/chiefindex-2026-interim-ceo-turnover)[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25340360-blue.svg)](https://doi.org/10.5281/zenodo.25340360) | Open CC BY 4.0 SEC Form 8-K and DEF 14A dataset of 37,784 public-company CEO tenures (2003 to 2026), 27,706 full-registrant exits, 24 recent interim CEO appointments, 24 scheduled 2027 handovers, and 100 audited executive claims ([live tracker](https://chiefindex.com/lists/current-interim-ceos), [Dataverse DOI](https://doi.org/10.7910/DVN/KPT9NS)) |
 
 
 
