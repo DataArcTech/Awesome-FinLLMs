@@ -16,8 +16,8 @@
 | 2023-06 | Pixiu Finma | Xie Q, Han W, Zhang X, et al.  | The FinAI & ChanceFocus Co. & Wuhan University, China<br/>(武汉大学等) | [![arXiv](https://img.shields.io/badge/Arxiv-2306.05443-b31b1b.svg?logo=arXiv)](https://arxiv.org/abs/2306.05443)[![github](https://img.shields.io/github/stars/The-FinAI/PIXIU.svg?style=social)](https://github.com/The-FinAI/PIXIU)[![huggingface](https://img.shields.io/badge/🤗-Model%207B-yellow.svg)](https://huggingface.co/ChanceFocus/finma-7b-full) | Pixiu: A large language model, instruction data and evaluation benchmark for finance | 
 | 2023-06 | FinGPT | Yang H, Liu X Y, Wang C D. | AI4Finance-Foundation | [![arXiv](https://img.shields.io/badge/Arxiv-2306.06031-b31b1b.svg?logo=arXiv)](https://arxiv.org/abs/2306.06031)[![github](https://img.shields.io/github/stars/AI4Finance-Foundation/FinGPT.svg?style=social)](https://github.com/AI4Finance-Foundation/FinGPT)[![huggingface](https://img.shields.io/badge/🤗-Model%207B%20lora-yellow.svg)](https://huggingface.co/FinGPT/fingpt-mt_llama2-7b_lora) | Fingpt: Open-source financial large language models |
 
-## Multi-modal Models
-coming soon
+<!-- ## Multi-modal Models
+coming soon -->
 
 ## Agent
 |  Date  | Name |      Author       |    Institute    | Links  | Paper
